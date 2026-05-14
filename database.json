@@ -1,0 +1,13 @@
+{
+  "users": [],
+  "owners": [],
+  "premium": [],
+  "ownerExpiry": {},
+  "premiumExpiry": {},
+  "statistics": {
+    "totalCommands": 0,
+    "totalPromos": 0,
+    "totalBroadcasts": 0,
+    "lastBackup": null
+  }
+}
